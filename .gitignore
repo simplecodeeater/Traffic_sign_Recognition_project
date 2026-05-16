@@ -1,0 +1,7 @@
+venv/
+Data set/
+Data set.zip
+model/
+
+__pycache__/
+*.pyc
