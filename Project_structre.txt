@@ -1,0 +1,26 @@
+This is the project structure i followed 
+
+Traffic-sign recognition/
+│
+├── Data set/
+│   ├── Meta/
+│   ├── Test/
+│   ├── Train/
+│   ├── Meta.csv
+│   ├── Test.csv
+│   └── Train.csv
+│
+├── model/
+│   └── traffic_sign_model.h5
+│
+├── utils/
+│   ├── labels.py
+│   ├── data_loader.py
+│   └── visualization.py
+│
+├── train.py
+├── app.py
+├── requirements.txt
+└── venv/
+
+Link for the dataset: https://www.kaggle.com/datasets/meowmeowmeowmeowmeow/gtsrb-german-traffic-sign
